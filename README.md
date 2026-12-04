@@ -253,7 +253,7 @@ With **2+ years** of experience, I build scalable, production-minded systems: pa
 
 | Project | Tech Stack | Stars | Forks | Description |
 |:--------|:-----------|:-----:|:-----:|:------------|
-| [**lightning**](https://api.github.com/repos/manziosee/lightning) | Various | ![](https://img.shields.io/github/stars/manziosee/lightning?style=flat-square&color=f5c518&labelColor=1a1b27) | ![](https://img.shields.io/github/forks/manziosee/lightning?style=flat-square&color=6e40c9&labelColor=1a1b27) | Lightning ⚡️ is latest version of the OpenFn platform, a DPG and DPI building block that governments use to manage complex service/workflow automation and data integration projects. |
+| [**lightning**](https://api.github.com/repos/manziosee/lightning) | Elixir | ![](https://img.shields.io/github/stars/manziosee/lightning?style=flat-square&color=f5c518&labelColor=1a1b27) | ![](https://img.shields.io/github/forks/manziosee/lightning?style=flat-square&color=6e40c9&labelColor=1a1b27) | Lightning ⚡️ is latest version of the OpenFn platform, a DPG and DPI building block that governments use to manage complex service/workflow automation and data integration projects. |
 | [**bore**](https://api.github.com/repos/manziosee/bore) | Various | ![](https://img.shields.io/github/stars/manziosee/bore?style=flat-square&color=f5c518&labelColor=1a1b27) | ![](https://img.shields.io/github/forks/manziosee/bore?style=flat-square&color=6e40c9&labelColor=1a1b27) | 🕳 bore is a simple CLI tool for making tunnels to localhost |
 | [**mycadet-temp**](https://api.github.com/repos/manziosee/mycadet-temp) | TypeScript | ![](https://img.shields.io/github/stars/manziosee/mycadet-temp?style=flat-square&color=f5c518&labelColor=1a1b27) | ![](https://img.shields.io/github/forks/manziosee/mycadet-temp?style=flat-square&color=6e40c9&labelColor=1a1b27) | Temporary private mirror of vellum-ai/vellum-assistant for the Cadet rebrand |
 | [**atlas**](https://api.github.com/repos/manziosee/atlas) | Go | ![](https://img.shields.io/github/stars/manziosee/atlas?style=flat-square&color=f5c518&labelColor=1a1b27) | ![](https://img.shields.io/github/forks/manziosee/atlas?style=flat-square&color=6e40c9&labelColor=1a1b27) | A distributed edge service-discovery system in Go. Nodes find each other through a SWIM-style gossip protocol, without a central database or a leader. When a node dies, the rest of the cluster knows within seconds. |
@@ -277,7 +277,7 @@ With **2+ years** of experience, I build scalable, production-minded systems: pa
       <a href="https://github.com/manziosee/lightning"><b>🔷 lightning</b></a><br/>
       <sub>Lightning ⚡️ is latest version of the OpenFn platform, a DPG and DPI building block that governments use to manage complex service/workflow automation and data integration projects.</sub>
       <br/><br/>
-      <img src="https://img.shields.io/badge/Various-555555?style=flat-square&logo=various&logoColor=white" alt="Various" />
+      <img src="https://img.shields.io/badge/Elixir-555555?style=flat-square&logo=elixir&logoColor=white" alt="Elixir" />
       <br/><br/>
       <img src="https://img.shields.io/github/stars/manziosee/lightning?style=flat-square&color=f5c518&label=Stars" alt="Stars" />
       <img src="https://img.shields.io/github/forks/manziosee/lightning?style=flat-square&color=6e40c9&label=Forks" alt="Forks" />
